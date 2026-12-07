@@ -8,7 +8,7 @@ window.saladBoxProducts = [
   badge: 'High Protein Meal',
   shelfLife: 'Prepared Fresh Daily',
   description: 'Crunchy masala peanut salad served with fresh carrot, sliced cucumber, and crisp apple pieces.',
-  image: 'images/salads/peanut-salad.jpeg' // Update image filename if needed
+  image: 'assets/images/salads/peanut-salad.jpeg' // Update image filename if needed
 },
   {
   id: 'corn-egg-salad-box',
@@ -19,7 +19,7 @@ window.saladBoxProducts = [
   badge: 'High Protein Meal',
   shelfLife: 'Prepared Fresh Daily',
   description: 'Tossed corn chaat paired with protein-rich boiled egg, fresh sliced cucumber, and juicy orange segments.',
-  image: 'images/salads/sweet-corn-salad.jpeg'
+  image: 'assets/images/salads/sweet-corn-salad.jpeg'
 },
 
   {
@@ -31,7 +31,7 @@ window.saladBoxProducts = [
     badge: 'High Protein Meal',
     shelfLife: 'Prepared Fresh Daily',
     description: 'Spiced green peas salad paired with grated beetroot, fresh sliced cucumber, and nutritious red banana.',
-    image: 'images/salads/green-peas-salad.png'
+    image: 'assets/images/salads/green-peas-salad.png'
   },
   {
     id: 'white-chickpeas-babycorn-salad-box',
@@ -42,7 +42,7 @@ window.saladBoxProducts = [
     badge: 'High Protein Meal',
     shelfLife: 'Prepared Fresh Daily',
     description: 'Spiced white chana salad accompanied by tender baby corn, crunchy red cabbage, and a fresh banana.',
-    image: 'images/salads/white-chickpeas-salad.png'
+    image: 'assets/images/salads/white-chickpeas-salad.png'
   },
   {
     id: 'sprouts-egg-salad-box',
@@ -53,7 +53,7 @@ window.saladBoxProducts = [
     badge: 'High Protein Meal',
     shelfLife: 'Prepared Fresh Daily',
     description: 'Healthy green gram sprouts salad served with protein-rich boiled egg, baby corn, and juicy watermelon cubes.',
-    image: 'images/salads/sprouts-green gram-salad.png'
+    image: 'assets/images/salads/sprouts-green gram-salad.png'
   },
     {
     id: 'black-chickpeas-tapioca-salad-box',
@@ -64,7 +64,7 @@ window.saladBoxProducts = [
     badge: 'High Protein Meal',
     shelfLife: 'Prepared Fresh Daily',
     description: 'Nourishing black chickpeas chaat served with boiled tapioca (cassava), red banana, and fresh pomegranate arils.',
-    image: 'images/salads/black-chickpeas-salad.png'
+    image: 'assets/images/salads/black-chickpeas-salad.png'
   }
 
 ];

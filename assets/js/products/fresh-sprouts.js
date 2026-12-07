@@ -8,7 +8,7 @@ window.freshSproutProducts = [
     badge: 'High in Protein',
     shelfLife: 'Best before 3 days',
     description: 'Tender, hygienically sprouted whole green moong packed with plant protein, fiber, and easy digestibility.',
-    image: 'images/sprouts/sprouts-green-gram.jpeg'
+    image: 'assets/images/sprouts/sprouts-green-gram.jpeg'
   },
   {
     id: 'black-chickpea-sprouts',
@@ -19,7 +19,7 @@ window.freshSproutProducts = [
     badge: 'Boost Immunity',
     shelfLife: 'Best before 3 days',
     description: 'Crunchy, iron-rich sprouted kala chana ideal for muscle recovery, sustained energy, and morning salads.',
-    image: 'images/sprouts/black-chickpeas-sprouts.jpeg'
+    image: 'assets/images/sprouts/black-chickpeas-sprouts.jpeg'
   },
   {
     id: 'mixed-power-sprouts',
@@ -30,7 +30,7 @@ window.freshSproutProducts = [
     badge: 'Rich in Nutrition',
     shelfLife: 'Best before 3 days',
     description: 'Wholesome blend of green moong, black chana, horse gram, moth beans & lentils for complete amino acids.',
-    image: 'images/sprouts/mixed-sprouts.jpeg'
+    image: 'assets/images/sprouts/mixed-sprouts.jpeg'
   },
   {
   id: 'green-peas-sprouts',
@@ -41,7 +41,7 @@ window.freshSproutProducts = [
   badge: 'Boost Immunity',
   shelfLife: 'Best before 3 days',
   description: 'Fresh and tender sprouted green peas packed with fiber and essential vitamins for a healthy daily boost.',
-  image: 'images/sprouts/sprouts-green-peas.jpeg'
+  image: 'assets/images/sprouts/sprouts-green-peas.jpeg'
 },
 {
 id: 'ragi-sprouts',
@@ -52,6 +52,6 @@ id: 'ragi-sprouts',
   badge: 'Boost Immunity',
   shelfLife: 'Best before 3 days',
   description: 'Nutrient-dense sprouted finger millet packed with calcium and iron for strong bones and natural vitality.',
-  image: 'images/sprouts/ragi-sprouts.jpeg'
+  image: 'assets/images/sprouts/ragi-sprouts.jpeg'
 }
 ];
