@@ -85,11 +85,11 @@ document.getElementById('load-more-products').addEventListener('click', () => {
 document.querySelectorAll('.filter-btn').forEach(btn => {
   btn.addEventListener('click', () => {
     document.querySelectorAll('.filter-btn').forEach(b => {
-      b.classList.remove('active', 'bg-brand-green', 'text-white', 'shadow-sm');
-      b.classList.add('bg-brand-cream', 'text-brand-forest', 'border', 'border-brand-sage/60');
+      b.classList.remove('active', 'bg-brand-green', 'text-white', 'shadow-sm', 'hover:bg-brand-dark');
+      b.classList.add('bg-brand-cream', 'text-brand-forest', 'border', 'border-brand-sage/60', 'hover:bg-brand-mint');
     });
-    btn.classList.add('active', 'bg-brand-green', 'text-white', 'shadow-sm');
-    btn.classList.remove('bg-brand-cream', 'text-brand-forest', 'border', 'border-brand-sage/60');
+    btn.classList.add('active', 'bg-brand-green', 'text-white', 'shadow-sm', 'hover:bg-brand-dark');
+    btn.classList.remove('bg-brand-cream', 'text-brand-forest', 'border', 'border-brand-sage/60', 'hover:bg-brand-mint');
     renderProducts(btn.dataset.filter);
   });
 });
