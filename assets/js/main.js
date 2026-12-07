@@ -92,12 +92,11 @@ function toggleCartDrawer(forceOpen = null) {
 
 function checkoutCartViaWhatsApp() {
   if (cart.length === 0) return;
-  const lines = cart.map((item, i) => {
-    const productImageUrl = new URL(item.image, window.location.href).href;
-    return `${i + 1}. ${item.name} (${item.weight}) x ${item.qty} = ₹${item.price * item.qty}\n   Product Image: ${productImageUrl}`;
-  });
   const total = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
-  const message = `Hello JKV Healthy Food! I would like to place the following order:\n\n${lines.join('\n\n')}\n\n*Total Amount: ₹${total}*\nPlease confirm availability & delivery time.`;
+  const message = createWhatsAppOrderMessage(
+    cart.map(product => ({ product, quantity: product.qty })),
+    total
+  );
   window.open(`https://wa.me/919500009535?text=${encodeURIComponent(message)}`, '_blank', 'noopener,noreferrer');
 }
 

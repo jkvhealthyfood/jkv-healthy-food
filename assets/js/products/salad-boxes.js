@@ -65,6 +65,28 @@ window.saladBoxProducts = [
     shelfLife: 'Prepared Fresh Daily',
     description: 'Nourishing black chickpeas chaat served with boiled tapioca (cassava), red banana, and fresh pomegranate arils.',
     image: 'assets/images/salads/black-chickpeas-salad.png'
+    },
+    {
+      id: 'ragi-semiya-puttu',
+      name: 'Ragi Semiya Puttu',
+      category: 'salads',
+      weight: 'Fresh Single Portion',
+      price: 145,
+      badge: 'Nutritious Breakfast',
+      shelfLife: 'Prepared Fresh Daily',
+      description: 'Soft and delicious Ragi Semiya Puttu, prepared with nutritious finger millet vermicelli and gently steamed to perfection. A wholesome and tasty breakfast choice to start your day.',
+      image: 'assets/images/salads/ragi-semiya-puttu.jpeg'
+    },
+    {
+      id: 'white-chickpeas-red-cabbage-salad-box',
+      name: 'White Chickpeas Salad Box',
+      category: 'salads',
+      weight: 'Fresh Single Portion',
+      price: 130,
+      badge: 'High Protein Salad',
+      shelfLife: 'Prepared Fresh Daily',
+      description: 'Fresh and delicious White Chickpeas Salad, made with protein-rich white chickpeas and a mix of fresh vegetables. A light, tasty and satisfying choice for a healthy meal.',
+      image: 'assets/images/salads/white-chickpeas-and-red-cabbage-salad.jpeg'
   }
 
 ];

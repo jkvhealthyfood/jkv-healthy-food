@@ -5,6 +5,15 @@ const products = [
   ...window.readyToCookVegetableProducts
 ];
 
+function createWhatsAppOrderMessage(orderItems, totalAmount = null) {
+  const itemDetails = orderItems.map(({ product, quantity }) => {
+    return `*Product:* ${product.name}\n*Type:* ${product.weight}\n*Price:* ₹${product.price}\n*Quantity:* ${quantity}`;
+  }).join('\n\n');
+  const totalLine = totalAmount === null ? '' : `\n\n*Total Amount: ₹${totalAmount}*`;
+
+  return `Hello JKV Healthy Food!\n\nI would like to place an order:\n\n${itemDetails}${totalLine}\n\nPlease confirm my order. Thank you!`;
+}
+
 const productsPerPage = 4;
 let activeProductFilter = 'all';
 let visibleProductCount = productsPerPage;
@@ -19,8 +28,7 @@ function renderProducts(filter = activeProductFilter) {
   const filtered = filter === 'all' ? products : products.filter(p => p.category === filter);
 
   grid.innerHTML = filtered.slice(0, visibleProductCount).map(product => {
-    const productImageUrl = new URL(product.image, window.location.href).href;
-    const waText = encodeURIComponent(`Hello JKV Healthy Food! I would like to order:\n• ${product.name} (${product.weight}) - ₹${product.price}\n\nProduct Image:\n${productImageUrl}`);
+    const waText = encodeURIComponent(createWhatsAppOrderMessage([{ product, quantity: 1 }]));
     return `
       <article class="bg-brand-cream/70 hover:bg-white rounded-3xl border border-brand-sage/60 overflow-hidden shadow-soft hover:shadow-card transition-all duration-300 flex flex-col justify-between group">
         <div>
